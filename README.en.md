@@ -37,9 +37,9 @@ The installed folder should look like this:
 ### Install with Git
 
 ```bash
-git clone https://github.com/T-Zevin/Santa-Scholar-Codex-Pet.git
+git clone https://github.com/T-Zevin/mypet.git
 mkdir -p ~/.codex/pets/santa-scholar
-cp Santa-Scholar-Codex-Pet/pet.json Santa-Scholar-Codex-Pet/spritesheet.webp ~/.codex/pets/santa-scholar/
+cp mypet/pet.json mypet/spritesheet.webp ~/.codex/pets/santa-scholar/
 ```
 
 ## Animation States
@@ -71,7 +71,7 @@ Full frame sheet:
 ## Files
 
 ```text
-Santa-Scholar-Codex-Pet/
+mypet/
 ├── pet.json                 # Pet identity, description, and spritesheet path
 ├── spritesheet.webp         # Complete animation atlas used by Codex
 ├── assets/
@@ -88,4 +88,3 @@ Santa-Scholar-Codex-Pet/
 This project is available under the [MIT License](LICENSE).
 
 Copyright (c) 2026 T-Zevin
-

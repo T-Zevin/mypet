@@ -37,9 +37,9 @@
 ### 方法二：使用 Git
 
 ```bash
-git clone https://github.com/T-Zevin/Santa-Scholar-Codex-Pet.git
+git clone https://github.com/T-Zevin/mypet.git
 mkdir -p ~/.codex/pets/santa-scholar
-cp Santa-Scholar-Codex-Pet/pet.json Santa-Scholar-Codex-Pet/spritesheet.webp ~/.codex/pets/santa-scholar/
+cp mypet/pet.json mypet/spritesheet.webp ~/.codex/pets/santa-scholar/
 ```
 
 ## 🎬 动画状态
@@ -71,7 +71,7 @@ cp Santa-Scholar-Codex-Pet/pet.json Santa-Scholar-Codex-Pet/spritesheet.webp ~/.
 ## 📁 文件说明
 
 ```text
-Santa-Scholar-Codex-Pet/
+mypet/
 ├── pet.json                 # 宠物名称、描述和精灵图路径
 ├── spritesheet.webp         # Codex 使用的完整动画图集
 ├── assets/
@@ -88,4 +88,3 @@ Santa-Scholar-Codex-Pet/
 本项目采用 [MIT License](LICENSE) 开源。
 
 Copyright (c) 2026 T-Zevin
-
